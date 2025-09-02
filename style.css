@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+}
+
+nav {
+  margin: 15px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: blue;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
